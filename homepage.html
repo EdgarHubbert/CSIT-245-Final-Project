@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Homepage</title>
+
+    <!-- Link to CSS -->
+
+    <link rel="stylesheet" type="text/css" href="EdgarHubbertFinalProject.css">
+</head>
+<body>
+
+    <!-- Homepage Navigation-->
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="spaceforcequiz.html">Space Force Quiz</a>
+        <a href="airforcequiz.html">Air Force Quiz</a>
+        <a href="fitness.html">Fitness</a>
+        <a href="pipeline.html">Pipeline</a>
+        <a href="career.html">Career</a>
+    </nav>
+
+    <br>
+
+    <!-- Welcome! -->
+
+    <h1 id="firstHeading">Greetings!</h1>
+
+    <h1 id="secondHeading">My Journey Toward Becoming an Officer in the Space Force</h1>
+
+    <br>
+
+    <h2 id="yHeading">My Why</h2>
+
+    <br>
+
+    <!-- Intro -->
+
+    <p id="mission">
+        I want to join the Space Force because it is the newest armed forces branch and there aren't a lot of black officers. 
+        My father retired from the Air Force and my mother works for the Air Force as a civilian. 
+        Ever since I was kid, I always wanted to serve in the military. 
+        I hope to inspire people that look like me to what to be in the Space Force.
+        Participating in AFROTC, I developed a tremendous passion for serving my country as a Space Force Cyber Operations officer.
+    </p>
+
+    <br><br>
+
+    <!-- Space Satellite -->
+
+    <img src="245 Final Pictures/SpaceDelta2System.jpg" alt="Space Delta 2 Satellite" width="300" height="300"> 
+    <br><br>
+
+    <!-- Change Text button -->
+
+    <button onclick="changeMission()">
+        Change Text
+    </button>
+
+    <br><br>
+
+    <h2 id="customHeading">Customize Homepage</h2>
+
+    <br>
+
+    <!-- Change Heading Color -->
+    <label>Heading:</label>
+     <select onchange="changeHeadingColors(this.value)">
+        <option value="">Choose a color</option>
+        <option value="gold">Gold</option>
+        <option value="yellow">Yellow</option>
+    </select>
+
+    <br><br>
+
+    <!-- Change the Background Color -->
+
+    <label>Background:</label>
+    <select id="backgroundSelect" onchange="changeBackground()">
+        <option value="red">Red</option>
+        <option value="lightblue">Light Blue</option>
+        <option value="green">Green</option>
+    </select>
+
+    <br><br>
+
+    <!-- Change the Text Color -->
+
+    <label>Text Color:</label>
+    <select id="textColorSelect" onchange="changeTextColor()">
+        <option value="purple">Purple</option>
+        <option value="blue">Blue</option>
+        <option value="pink">Pink</option>
+        <option value="orange">Orange</option>
+    </select>
+   
+    <br><br>
+
+    <!-- Choose between two different Images -->
+
+    <label>Choose an Image:</label>
+    <select id="imageSelect" onchange="changeImage()">
+        <option value="245 Final Pictures/CommendationAward.jpg">Commendation Award Pic</option>
+        <option value="245 Final Pictures/100PFADiningInPic.jpg">100 PFA Award</option>
+    </select>
+
+    <br><br>
+
+    <img id="mainImage" src="245 Final Pictures/CommendationAward.jpg" width="400" height="300">
+
+    <!-- Air and Space Force Links -->
+
+    <h2 id="linkHeading">Helpful Links</h2>
+
+    <p>
+        Additional information about the Space Force:
+    </p>
+
+    <a href="https://www.spaceforce.mil/" target="_blank">
+        Visit the Space Force Website
+    </a>
+
+    <br><br>
+
+    <p>
+        Additional information about the Air Force:
+    </p>
+
+    <br><br>
+
+    <a href="https://www.airforce.com/" target="_blank">
+        Visit the Air Force Website 
+    </a>
+
+    <br><br>
+
+    <p>
+        Additional information about Air Force Rotc:
+    </p>
+
+    <br><br>
+
+    <a href="https://www.afrotc.com/" target="_blank">
+        Visit the AFROTC Page 
+    </a>
+
+    <br><br>
+
+    <!-- Footer -->
+
+    <footer>
+        Edgar Hubbert II <br>
+        Dr. Zaman <br>
+        CSIT 245 Final Project <br>
+        Tuskegee University <br>
+    </footer>
+
+    <!-- Link to Javascript File-->
+
+<script src="EdgarHubbertFinalProject.js"></script>
+</body>
+</html>
