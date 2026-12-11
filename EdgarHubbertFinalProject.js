@@ -36,15 +36,6 @@ function changeTextColor()
     document.body.style.color = color;
 }
 
-// Change homepage image
-
-function changeImage()
-{
-    let image = document.getElementById("imageSelect").value;
-
-    document.getElementById("mainImage").src = image;
-}
-
 // ********************************************** 
 
 // Space Force Quiz Page
