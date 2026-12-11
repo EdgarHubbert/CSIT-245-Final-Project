@@ -1,0 +1,120 @@
+
+/* Font Type for all Pages */
+
+body
+{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: #1f3b73;
+    color: white;
+    margin: 15px;
+}
+
+h1, h2, h3, h4, h5, h6
+{
+    color:rgb(184, 6, 6);
+}
+
+/* Navigation Color */
+
+nav
+{
+    background-color:blanchedalmond;
+    padding: 10px;
+}
+
+nav a 
+{
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+    font-weight: bold;
+}
+
+img
+{
+    width: 250px;
+    border-radius: 5px;
+}
+
+button
+{
+    background-color: lightcyan;
+    font-style: italic;
+    color: black;
+    padding: 10px 20px;
+}
+
+select
+{
+    padding: 10px;
+    color: black;
+}
+
+#clock
+{
+    font-size: 30px;
+    color: rgb(184, 6, 6);
+    margin-top: 20px;
+}
+
+/* Pipeline Table Style */
+
+table
+{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border: 2px solid black;
+}
+
+th
+{
+    background-color: #1f3b73;
+    color: white;
+}
+
+th, td
+{
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(even)
+{
+    background: color #f2f2f2;
+}
+
+/* Footer For all Pages */
+
+footer
+{
+    text-align: left;
+    font-size: large;
+    font-style: italic;
+    font-weight: bold;
+    color: white;
+    margin-top: 15px;
+}
+
+/* For Navigation Section */
+
+a:hover
+{
+    color: gold;
+}
+
+/* Cyber Pictures */
+
+.cyberImages
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px
+}
+
+.cyberImages img
+{
+    border-radius: 10px;
+}
